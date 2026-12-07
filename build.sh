@@ -2,7 +2,7 @@
 
 set -e
 
-VERSION="2.0.0"
+VERSION="2.0.1"
 PROTECTED_MODE="no"
 
 export GO15VENDOREXPERIMENT=1

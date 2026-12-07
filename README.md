@@ -4,8 +4,8 @@
 [![build](https://github.com/esimov/triangle/actions/workflows/build.yml/badge.svg)](https://github.com/esimov/triangle/actions/workflows/build.yml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/esimov/triangle.svg)](https://pkg.go.dev/github.com/esimov/triangle)
 [![license](https://img.shields.io/github/license/esimov/triangle)](./LICENSE)
-[![release](https://img.shields.io/badge/release-v2.0.0-blue.svg)](https://github.com/esimov/triangle/releases/tag/v2.0.0)
-[![homebrew](https://img.shields.io/badge/homebrew-v2.0.0-orange.svg)](https://formulae.brew.sh/formula/triangle)
+[![release](https://img.shields.io/badge/release-v2.0.1-blue.svg)](https://github.com/esimov/triangle/releases/tag/v2.0.1)
+[![homebrew](https://img.shields.io/badge/homebrew-v2.0.1-orange.svg)](https://formulae.brew.sh/formula/triangle)
 
 **▲ Triangle** is a tool for generating triangulated image using [delaunay triangulation](https://en.wikipedia.org/wiki/Delaunay_triangulation). It takes a source image and converts it to an abstract image composed of tiles of triangles.
 
@@ -35,7 +35,7 @@ Head over to this [subtopic](#key-features) to get a better understanding of the
 
 ## Installation and usage
 ```bash
-$ go install github.com/esimov/triangle/v2/cmd/triangle@latest 
+$ go install github.com/esimov/triangle/v2/cmd/triangle@latest
 ```
 You can also download the binary file from the [releases](https://github.com/esimov/triangle/releases) folder.
 
