@@ -2,7 +2,6 @@
 # ![Triangle logo](https://user-images.githubusercontent.com/883386/32769128-4d9625c6-c923-11e7-9a96-030f2f0efff3.png)
 
 [![build](https://github.com/esimov/triangle/actions/workflows/build.yml/badge.svg)](https://github.com/esimov/triangle/actions/workflows/build.yml)
-[![Go Report Card](https://goreportcard.com/badge/github.com/esimov/triangle)](https://goreportcard.com/report/github.com/esimov/triangle)
 [![Go Reference](https://pkg.go.dev/badge/github.com/esimov/triangle.svg)](https://pkg.go.dev/github.com/esimov/triangle)
 [![license](https://img.shields.io/github/license/esimov/triangle)](./LICENSE)
 [![release](https://img.shields.io/badge/release-v2.0.0-blue.svg)](https://github.com/esimov/triangle/releases/tag/v2.0.0)
@@ -26,7 +25,6 @@
 - [x] There is no need to specify the file type, the CLI tool can recognize automatically the input and output file type.
 - [x] Can accept image URL as parameter for the `-in` flag.
 - [x] Possibility to save the generated image as an **SVG** file.
-- [x] The generated SVG file can be accessed from the Web browser directly.
 - [x] Clean and intuitive API. The API not only that accepts image files but can also work with image data. This means that the [`Draw`](https://github.com/esimov/triangle/blob/65672f53a60a6a35f5e85bed69e46e97fe2d2def/process.go#L82) method can be invoked even on data streams. Check this [demo](https://github.com/esimov/pigo-wasm-demos#face-triangulator) for reference.
 - [x] Support for pipe names (possibility to pipe in and pipe out the source and destination image).
 
@@ -37,7 +35,7 @@ Head over to this [subtopic](#key-features) to get a better understanding of the
 
 ## Installation and usage
 ```bash
-$ go install github.com/esimov/triangle/v2/cmd/triangle@v2.0.0 
+$ go install github.com/esimov/triangle/v2/cmd/triangle@latest 
 ```
 You can also download the binary file from the [releases](https://github.com/esimov/triangle/releases) folder.
 
@@ -160,7 +158,7 @@ $ triangle -in samples/input.jpg -out output.svg -web=true
 The following output file types are supported: `.jpg`, `.jpeg`, `.png`, `.bmp`, `.svg`.
 
 ### Tweaks
-Setting a lower points threshold, the resulted image will be more like a cubic painting. You can even add a noise factor, generating a more artistic, grainy image.
+Setting a lower threshold, the resulted image will be more like a cubic painting. You can even add a noise factor, generating a more artistic, grainy image.
 
 Here are some examples you can experiment with:
 ```bash
