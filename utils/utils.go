@@ -21,10 +21,12 @@ func FormatTime(d time.Duration) string {
 		return fmt.Sprintf("%dh:%dm:%ds",
 			int64(d.Hours()), int64(remainingMinutes), int64(remainingSeconds))
 	}
-	remainingHours := math.Mod(d.Hours(), 24)
-	remainingMinutes := math.Mod(d.Minutes(), 60)
-	remainingSeconds := math.Mod(d.Seconds(), 60)
+
+	hours := math.Mod(d.Hours(), 24)
+	minutes := math.Mod(d.Minutes(), 60)
+	seconds := math.Mod(d.Seconds(), 60)
+
 	return fmt.Sprintf("%dd:%dh:%dm:%ds",
-		int64(d.Hours()/24), int64(remainingHours),
-		int64(remainingMinutes), int64(remainingSeconds))
+		int64(d.Hours()/24), int64(hours),
+		int64(minutes), int64(seconds))
 }

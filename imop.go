@@ -4,8 +4,6 @@ import (
 	"image"
 	"image/color"
 	"math"
-
-	"golang.org/x/exp/constraints"
 )
 
 // Grayscale converts the image to grayscale mode.
@@ -140,30 +138,6 @@ func convolutionFilter(matrix []float64, img *image.NRGBA, divisor float64) {
 			img.Pix[(x+istep)<<2] = uint8(r) & 0xFF
 		}
 	}
-}
-
-// Min returns the smallest value between two numbers.
-func Min[T constraints.Ordered](values ...T) T {
-	var acc T = values[0]
-
-	for _, v := range values {
-		if v < acc {
-			acc = v
-		}
-	}
-	return acc
-}
-
-// Max returns the biggest value between two numbers.
-func Max[T constraints.Ordered](values ...T) T {
-	var acc T = values[0]
-
-	for _, v := range values {
-		if v > acc {
-			acc = v
-		}
-	}
-	return acc
 }
 
 // setBlurMatrix populates a matrix table with values used in conjunction with the convolution filter operator.

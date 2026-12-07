@@ -35,9 +35,9 @@ func addNoise(amount int, src *image.RGBA) {
 				gf += noise
 				bf += noise
 			}
-			r2 := Max(0, Min(255, uint8(rf)))
-			g2 := Max(0, Min(255, uint8(gf)))
-			b2 := Max(0, Min(255, uint8(bf)))
+			r2 := max(0, min(255, uint8(rf)))
+			g2 := max(0, min(255, uint8(gf)))
+			b2 := max(0, min(255, uint8(bf)))
 
 			src.Set(x, y, color.RGBA{R: r2, G: g2, B: b2, A: uint8(a)})
 		}

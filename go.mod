@@ -1,6 +1,6 @@
 module github.com/esimov/triangle/v2
 
-go 1.18
+go 1.27
 
 require (
 	github.com/fogleman/gg v1.0.0

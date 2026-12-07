@@ -4,12 +4,12 @@ import (
 	"bytes"
 	"image"
 	_ "image/png"
-	"io/ioutil"
+	"os"
 	"testing"
 )
 
 func BenchmarkDraw(b *testing.B) {
-	buf, err := ioutil.ReadFile("./output/sample_0.png")
+	buf, err := os.ReadFile("./output/sample_0.png")
 	if err != nil {
 		b.Skipf("Failed opening test file: %v", err)
 	}
@@ -28,7 +28,7 @@ func BenchmarkDraw(b *testing.B) {
 	p := Image{Processor: proc}
 
 	b.ResetTimer()
-	for i := 0; i < b.N; i++ {
+	for b.Loop() {
 		_, _, _, err = p.Draw(img, proc, func() {})
 		if err != nil {
 			b.Fatalf("Failed drawing triangle benchmark image: %v", err)

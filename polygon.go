@@ -45,10 +45,7 @@ func (p *Processor) GetPoints(img *image.NRGBA, threshold, maxPoints int) []Poin
 		}
 	}
 	ilen := len(points)
-	limit := int(float64(ilen) * p.PointRate)
-	if limit > maxPoints {
-		limit = maxPoints
-	}
+	limit := min(int(float64(ilen)*p.PointRate), maxPoints)
 
 	for i := 0; i < limit && i < ilen; i++ {
 		j := int(float64(ilen) * r.Float64())
